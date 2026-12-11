@@ -1,0 +1,10 @@
+
+{
+  "id": "kitchen-manager",
+  "name": "Kitchen Manager",
+  "version": "0.1.0",
+  "minAppVersion": "1.15.1",
+  "description": "Manage recipes, meal plans, shopping lists and kitchen inventory.",
+  "author": "Andrew Gavrick",
+  "isDesktopOnly": false
+}

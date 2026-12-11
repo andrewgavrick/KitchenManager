@@ -1,0 +1,12 @@
+node_modules/
+.obsidian/
+.env
+.env.*
+!.env.example
+
+dist/
+coverage/
+*.log
+
+.DS_Store
+Thumbs.db
