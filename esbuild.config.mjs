@@ -57,6 +57,10 @@ const copyPlugin = {
           fs.copyFileSync(source, destination);
         }
       }
+      fs.copyFileSync(
+        path.resolve("manifest.json"),
+        path.join(outputDir, "manifest.json")
+      );
 
       fs.copyFileSync(
         path.resolve("manifest.json"),

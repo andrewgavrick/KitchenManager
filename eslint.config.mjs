@@ -9,7 +9,6 @@ export default ts.config(
   js.configs.recommended,
   ...ts.configs.recommended,
 
-  // Вот этот блок — для JS/MJS-файлов, включая esbuild.config.mjs
   {
     files: ["*.mjs", "*.js"],
     languageOptions: {
@@ -17,7 +16,6 @@ export default ts.config(
     },
   },
 
-  // А этот — для TypeScript
   {
     files: ["src/**/*.ts", "src/**/*.tsx", "tests/**/*.ts"],
     languageOptions: {
